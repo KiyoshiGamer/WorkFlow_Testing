@@ -1,8 +1,8 @@
 import { describe, it, expect, vi, beforeEach } from "vitest";
 
 /**
- * Test Suite: Login Testing
- * JIRA Issue: [TEST-3] Login Testing
+ * Test Suite: Create a web app
+ * JIRA Issue: [TEST-27] Create a web app
  * Assignee: QA Engineer
  * 
  * Acceptance Criteria Verified:
@@ -13,7 +13,7 @@ import { describe, it, expect, vi, beforeEach } from "vitest";
  * - Document and report discovered defects
  */
 
-describe("[TEST-3] Login Testing", () => {
+describe("[TEST-27] Create a web app", () => {
   const validCredentials = {
     email: "developer@flowforge.dev",
     password: "Password123!",
